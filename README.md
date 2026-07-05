@@ -1,7 +1,18 @@
-# Movie Ticketing System
+# Movie Ticket Booking System
 
-A practice project for building a movie ticketing system.
+In this tutorial, you'll build a real movie ticket booking system from scratch. We'll start with the basics and add features one at a time. By the end, you'll have a working program and understand fundamental Python concepts!
 
-## Status
+## What You'll Learn
 
-Early development — project scaffolding in progress.
+- Variables and Data Types
+- User Input
+- Conditional Statements (if/else)
+- Lists
+- Loops (while/for)
+- Functions
+- Dictionaries
+- Basic String Formatting
+
+## The Learning Approach
+
+We'll build this project in 7 stages, each introducing one new concept. You can run the code at each stage to see it work!
