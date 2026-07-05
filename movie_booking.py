@@ -1,21 +1,19 @@
-# Stage 3: Conditional logic
+# Stage 4: Using lists
 
-movie_name = "The Adventure Begins"
-ticket_price = 10
-available_seats = 50
+movies = ["The Adventure Begins", "Space Warriors", "Comedy Night", "Pritam and Pedro"]
+prices = [10, 12, 8, 12]
+available_seats = [50, 30, 60, 80]
 
 print("🎬 Welcome to the Movie Theater!")
-print("Now Showing:", movie_name)
-print("Ticket Price: $" + str(ticket_price))
-print("Available Seats:", available_seats)
-print()
+print("\n🍿 Now Showing:")
+print("1.", movies[0], "- $" + str(prices[0]))
+print("2.", movies[1], "- $" + str(prices[1]))
+print("3.", movies[2], "- $" + str(prices[2]))
+print("4.", movies[3], "- $" + str(prices[3]))
 
-tickets_wanted = input("How many tickets do you want? ")
-tickets_wanted = int(tickets_wanted)
+choice = input("\nChoose a movie (1-4): ")
+choice = int(choice) - 1  # Convert to list index (0, 1, or 2)
 
-# Check if we have enough seats
-if tickets_wanted <= available_seats:
-    total_cost = tickets_wanted * ticket_price
-    print("✅ Great! Your total is $" + str(total_cost))
-else:
-    print("❌ Sorry, we only have", available_seats, "seats available")
+print("\nYou selected:", movies[choice])
+print("Price:", prices[choice])
+print("Available Seats:", available_seats[choice])
